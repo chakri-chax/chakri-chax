@@ -39,9 +39,9 @@ staking and lock-based incentives, and cross-chain settlement with bridges, mult
 ### Tech stack
 
 - **Languages:** Solidity · TypeScript · JavaScript · Rust · Python · Go
-- **Chains:** Ethereum / EVM · Polygon · BNB Chain · Hyperledger Besu · CoreDAO · Venom · NEAR · Aptos
-- **Standards:** ERC-20 · ERC-721 · ERC-1155 · ERC-3643 · NEP-141 · upgradeable proxies
-- **Tooling:** Hardhat · OpenZeppelin · Ethers.js · Chainlink · Locklift · cargo-near
+- **Chains:** Ethereum / EVM · Polygon · BNB Chain · Hyperledger Besu · CoreDAO · Venom · Aptos
+- **Standards:** ERC-20 · ERC-721 · ERC-1155 · ERC-3643 · upgradeable proxies
+- **Tooling:** Hardhat · OpenZeppelin · Ethers.js · Chainlink · Locklift
 - **Backend & infra:** Node.js · GraphQL · MongoDB · Docker · AWS EC2 · Geth
 
 ---
